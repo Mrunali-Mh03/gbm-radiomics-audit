@@ -255,7 +255,7 @@ git clone https://github.com/Mrunali-Mh03/gbm-radiomics-audit.git
 cd gbm-radiomics-audit
 pip install -r requirements.txt
 # place the downloaded cohort files in data/raw/ (see data/raw/README.md)
-jupyter notebook notebook.ipynb
+jupyter notebook Glioma_Radiogenomics.ipynb
 ```
 
 ```text
@@ -264,7 +264,7 @@ jupyter notebook notebook.ipynb
 │   │   └── README.md               # Which files to download, and from where
 │   └── feature_mapping.csv         # Hand-built semantic map (38 base defs -> 462 pairs)
 ├── glcm_energy_raw_vs_zscore.png
-├── notebook.ipynb                  # Cells 1-7 (reproducible end-to-end audit)
+├── Glioma_Radiogenomics.ipynb                  # Cells 1-7 (reproducible end-to-end audit)
 ├── requirements.txt
 ├── .gitignore
 ├── LICENSE
